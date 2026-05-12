@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy | Abyssal Foundry</title>
+    <style>
+        :root {
+            --bg-color: #0f111a;
+            --card-bg: #1a1c25;
+            --accent-color: #7f5af0;
+            --text-main: #fffffe;
+            --text-dim: #94a1b2;
+            --success: #2cb67d;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            background-color: var(--bg-color);
+            color: var(--text-main);
+            line-height: 1.6;
+            padding: 40px 20px;
+        }
+
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            animation: fadeIn 0.8s ease-out;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        header {
+            text-align: center;
+            margin-bottom: 60px;
+        }
+
+        .logo-area {
+            display: flex;
+            justify-content: center;
+            gap: 5px;
+            margin-bottom: 20px;
+        }
+
+        /* Animated Visualizer Icon */
+        .bar {
+            width: 6px;
+            height: 20px;
+            background-color: var(--accent-color);
+            border-radius: 3px;
+            animation: bounce 1s ease-in-out infinite alternate;
+        }
+        .bar:nth-child(2) { animation-delay: 0.2s; height: 35px; }
+        .bar:nth-child(3) { animation-delay: 0.4s; height: 25px; }
+        .bar:nth-child(4) { animation-delay: 0.1s; height: 40px; }
+        .bar:nth-child(5) { animation-delay: 0.3s; height: 15px; }
+
+        @keyframes bounce {
+            from { transform: scaleY(0.5); }
+            to { transform: scaleY(1.2); }
+        }
+
+        h1 {
+            font-size: 2.5rem;
+            color: var(--text-main);
+            margin-bottom: 10px;
+        }
+
+        .publisher {
+            color: var(--accent-color);
+            font-weight: 600;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        section {
+            background-color: var(--card-bg);
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 25px;
+            border: 1px solid #24262f;
+            transition: transform 0.3s ease;
+        }
+
+        section:hover {
+            transform: scale(1.01);
+        }
+
+        h2 {
+            color: var(--accent-color);
+            margin-bottom: 15px;
+            font-size: 1.4rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        p {
+            color: var(--text-dim);
+            margin-bottom: 15px;
+        }
+
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        li {
+            color: var(--text-dim);
+            margin-bottom: 10px;
+            padding-left: 20px;
+            position: relative;
+        }
+
+        li::before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: var(--accent-color);
+        }
+
+        footer {
+            text-align: center;
+            margin-top: 50px;
+            padding-top: 20px;
+            border-top: 1px solid #24262f;
+            color: var(--text-dim);
+            font-size: 0.85rem;
+        }
+
+        .last-update {
+            font-style: italic;
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 600px) {
+            h1 { font-size: 1.8rem; }
+            section { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <div class="logo-area">
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+                <div class="bar"></div>
+            </div>
+            <h1>Abyssal Foundry</h1>
+            <p class="publisher">Official Privacy Policy</p>
+        </header>
+
+        <section>
+            <h2>Introduction</h2>
+            <p>At Abyssal Foundry, we believe privacy is a fundamental right. Our applications are built to be fast, efficient, and respectful of your data. This policy explains how we handle the minimal permissions required across our apps and games to function properly.</p>
+        </section>
+
+        <section>
+            <h2>Data Collection & Privacy</h2>
+            <p><strong>We do not collect any personal data.</strong></p>
+            <ul>
+                <li>No email addresses, names, or contact information are required to use our main applications.</li>
+                <li>No usage statistics or tracking identifiers are sent to our servers.</li>
+                <li>Your local files, such as your music library or game saves, stay exclusively on your device.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>App Permissions</h2>
+            <p>Depending on the specific application you are using (such as our music players or games), we may request certain permissions. Here is how we handle them:</p>
+            <ul>
+                <li><strong>Audio Recording (RECORD_AUDIO):</strong> Used strictly for local graphical processing (e.g., Spectrum Visualizers in music apps). <strong>No audio is ever recorded, saved, or transmitted.</strong> The data is processed locally in RAM and discarded immediately.</li>
+                <li><strong>Storage:</strong> Used to read local files required by the app, such as music, assets, or save states.</li>
+                <li><strong>Internet:</strong> Used exclusively for core functionalities like downloading requested user content. No tracking or telemetry data is transmitted during this process.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h2>Third-Party Services & Ads</h2>
+            <p>Our applications prioritize a clean, offline-first experience. We do not integrate third-party advertisements or invasive analytics SDKs. We do not share information with third parties because we do not collect it in the first place.</p>
+        </section>
+
+        <section>
+            <h2>Contact</h2>
+            <p>If you have any questions about this Privacy Policy or any of our applications, feel free to contact the developer:</p>
+            <p style="color: var(--text-main);"><strong>samns</strong><br>
+            Developer at Abyssal Foundry</p>
+        </section>
+
+        <footer>
+            <p class="last-update">Last Updated: May 2026</p>
+            <p>&copy; 2026 Abyssal Foundry. All rights reserved.</p>
+        </footer>
+    </div>
+
+</body>
+</html>
